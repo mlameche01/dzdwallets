@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>DZD Wallet — Demo</title>
+<style>
+  body{font-family:Arial,Helvetica,sans-serif;margin:0;display:flex;height:100vh;}
+  nav{width:260px;background:#0b1220;color:#fff;padding:16px;overflow:auto}
+  nav h2{font-size:18px;margin-top:0}
+  nav a{color:#9ecbff;display:block;margin:6px 0;text-decoration:none}
+  main{flex:1;overflow:auto;background:#f6f8fb;padding:20px}
+  .frame{border:1px solid #ddd;background:#fff;padding:12px;border-radius:8px}
+  .topbar{margin-bottom:12px}
+  footer{font-size:12px;color:#666;margin-top:12px}
+  .page-link{font-size:13px}
+</style>
+</head>
+<body>
+<nav>
+  <h2>DZD Wallet — Pages</h2>
+  <p>Page d'accueil sélectionnée: <strong>web_welcome_page/code.html</strong></p>
+  <hr/>
+  <div>
+<a class="page-link" href="pages/confirm_recovery_phrase/code.html" target="_blank">confirm_recovery_phrase/code.html</a>
+<a class="page-link" href="pages/connect/create_web_wallet_page/code.html" target="_blank">connect/create_web_wallet_page/code.html</a>
+<a class="page-link" href="pages/create_new_wallet/code.html" target="_blank">create_new_wallet/code.html</a>
+<a class="page-link" href="pages/dzd_faucet_page/code.html" target="_blank">dzd_faucet_page/code.html</a>
+<a class="page-link" href="pages/dzd_faucet_screen/code.html" target="_blank">dzd_faucet_screen/code.html</a>
+<a class="page-link" href="pages/gas_faucet_page/code.html" target="_blank">gas_faucet_page/code.html</a>
+<a class="page-link" href="pages/gas_faucet_screen_1/code.html" target="_blank">gas_faucet_screen_1/code.html</a>
+<a class="page-link" href="pages/gas_faucet_screen_2/code.html" target="_blank">gas_faucet_screen_2/code.html</a>
+<a class="page-link" href="pages/import_existing_wallet/code.html" target="_blank">import_existing_wallet/code.html</a>
+<a class="page-link" href="pages/key_features_overview/code.html" target="_blank">key_features_overview/code.html</a>
+<a class="page-link" href="pages/receive_token_page/code.html" target="_blank">receive_token_page/code.html</a>
+<a class="page-link" href="pages/receive_token_screen/code.html" target="_blank">receive_token_screen/code.html</a>
+<a class="page-link" href="pages/recovery_phrase_backup/code.html" target="_blank">recovery_phrase_backup/code.html</a>
+<a class="page-link" href="pages/security_info/backup_reminder_page/code.html" target="_blank">security_info/backup_reminder_page/code.html</a>
+<a class="page-link" href="pages/security_setup/connect_wallet/code.html" target="_blank">security_setup/connect_wallet/code.html</a>
+<a class="page-link" href="pages/send_token_page/code.html" target="_blank">send_token_page/code.html</a>
+<a class="page-link" href="pages/send_token_screen/code.html" target="_blank">send_token_screen/code.html</a>
+<a class="page-link" href="pages/settings_page/code.html" target="_blank">settings_page/code.html</a>
+<a class="page-link" href="pages/settings_screen/code.html" target="_blank">settings_screen/code.html</a>
+<a class="page-link" href="pages/transaction_details_page/code.html" target="_blank">transaction_details_page/code.html</a>
+<a class="page-link" href="pages/transaction_details_screen/code.html" target="_blank">transaction_details_screen/code.html</a>
+<a class="page-link" href="pages/transaction_history_page/code.html" target="_blank">transaction_history_page/code.html</a>
+<a class="page-link" href="pages/wallet_dashboard/code.html" target="_blank">wallet_dashboard/code.html</a>
+<a class="page-link" href="pages/web_wallet_dashboard/code.html" target="_blank">web_wallet_dashboard/code.html</a>
+<a class="page-link" href="pages/web_welcome_page/code.html" target="_blank">web_welcome_page/code.html</a>
+<a class="page-link" href="pages/welcome_screen/code.html" target="_blank">welcome_screen/code.html</a>
+
+  </div>
+  <hr/>
+  <p>Assets: <br/><a href="assets/screenshots/" target="_blank">/assets/screenshots/</a></p>
+  <footer>Généré automatiquement — prêt pour GitHub Pages</footer>
+</nav>
+<main>
+  <div class="topbar">
+    <h1>DZD Wallet — Demo</h1>
+    <p>Bienvenue — aperçu intégré de la page d'accueil choisie.</p>
+  </div>
+  <div class="frame">
+
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Header Bar -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto px-4">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">account_balance_wallet</span>
+<span class="text-xl font-bold text-slate-800 dark:text-white">DZD Wallet</span>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#features">Features</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#how-it-works">How It Works</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#security">Security</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#">Log In</a>
+</nav>
+<button class="md:hidden text-slate-800 dark:text-white">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- HeroSection -->
+<section class="py-16 md:py-24">
+<div class="container mx-auto">
+<div class="@container">
+<div class="flex flex-col gap-8 px-4 py-10 md:gap-12 lg:flex-row-reverse lg:items-center">
+<div class="w-full flex-1 bg-center bg-no-repeat aspect-square md:aspect-video lg:aspect-square bg-cover rounded-xl" data-alt="Stylized graphic of a smartphone showcasing the DZD wallet interface with charts and balance information." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA0-Nt1NvuOxqBgblNRH6YZgJolg3Iyt9GzZGXlA-bIY6pscV4mRtWyjUP7gppJQHbVevZc6cfGu2C-Uyy-BVcLQwkhOQSzEPLC7vR2O9NOarWcfd7mvfdYkEZ1GvwI4D6Ea6Nig3ZJBSk3LCtzkr9h6I--iEUgJOsHOOb5o2CrpiiDlEgFRSa-CViaBSI0cRTGAY2eURyF3nzgakLoeH0PWYsDiyIyNxPDjHvIHNU-lz3vEmSR9P9_O0B5qq6Imukg9Mx-aj4UYCtI");'></div>
+<div class="flex flex-1 flex-col gap-6 @[480px]:gap-8 lg:justify-center">
+<div class="flex flex-col gap-4 text-left">
+<h1 class="text-slate-900 dark:text-white text-4xl font-black leading-tight tracking-tighter md:text-5xl lg:text-6xl">The DZD Web Wallet</h1>
+<h2 class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal md:text-lg">Manage your DZD on the Fuse network with speed, security, and ease. Your funds, your control.</h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-background-dark text-base font-bold leading-normal tracking-wide transition-transform hover:scale-105">
+<span class="truncate">Create Your Wallet</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FeatureSection -->
+<section class="py-16 md:py-24 bg-slate-100 dark:bg-black/20" id="features">
+<div class="container mx-auto px-4">
+<div class="flex flex-col gap-10 @container">
+<div class="flex flex-col gap-4">
+<h2 class="text-slate-900 dark:text-white tracking-tight text-3xl font-bold leading-tight md:text-4xl max-w-2xl">Why Choose the DZD Wallet?</h2>
+<p class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal max-w-2xl">Experience the next generation of digital currency management, built for everyone.</p>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-6 p-0">
+<div class="flex flex-1 gap-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark p-6 flex-col">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">bolt</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight">Fast &amp; Low-Cost</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Leverage the Fuse network for near-instant transactions with minimal fees.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark p-6 flex-col">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">shield_lock</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight">Self-Custody &amp; Security</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">You are in full control of your keys and your funds. Not your keys, not your crypto.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark p-6 flex-col">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">devices</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight">Seamless Access</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Access your wallet anytime, anywhere, on both your desktop and mobile browser.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- "How It Works" Section -->
+<section class="py-16 md:py-24" id="how-it-works">
+<div class="container mx-auto px-4">
+<!-- SectionHeader -->
+<h2 class="text-slate-900 dark:text-white text-3xl font-bold leading-tight tracking-tight text-center mb-12">How It Works</h2>
+<!-- Timeline -->
+<div class="max-w-md mx-auto">
+<div class="grid grid-cols-[auto_1fr] gap-x-4">
+<div class="flex flex-col items-center gap-2 pt-2">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined">wallet</span>
+</div>
+<div class="w-px bg-slate-300 dark:bg-slate-700 h-full"></div>
+</div>
+<div class="flex flex-1 flex-col pb-10 pt-2">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">Step 1</p>
+<p class="text-slate-800 dark:text-white text-lg font-bold leading-normal">Create Your Wallet</p>
+<p class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal mt-1">Get started in seconds. No personal information required.</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-px bg-slate-300 dark:bg-slate-700 h-full"></div>
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined">add_card</span>
+</div>
+<div class="w-px bg-slate-300 dark:bg-slate-700 h-full"></div>
+</div>
+<div class="flex flex-1 flex-col pb-10">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">Step 2</p>
+<p class="text-slate-800 dark:text-white text-lg font-bold leading-normal">Fund Your Account</p>
+<p class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal mt-1">Easily deposit DZD to your new wallet address.</p>
+</div>
+<div class="flex flex-col items-center gap-2 pb-2">
+<div class="w-px bg-slate-300 dark:bg-slate-700 h-full"></div>
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined">send</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col pb-2">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">Step 3</p>
+<p class="text-slate-800 dark:text-white text-lg font-bold leading-normal">Send &amp; Receive DZD</p>
+<p class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal mt-1">Start transacting on the Fuse network instantly.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Security Section -->
+<section class="py-16 md:py-24 bg-slate-100 dark:bg-black/20" id="security">
+<div class="container mx-auto px-4">
+<div class="flex flex-col gap-10 @container items-center text-center">
+<div class="flex flex-col gap-4 max-w-3xl">
+<div class="text-primary mx-auto"><span class="material-symbols-outlined text-5xl">verified_user</span></div>
+<h2 class="text-slate-900 dark:text-white tracking-tight text-3xl font-bold leading-tight md:text-4xl">Your Security is Our Priority</h2>
+<p class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal">The DZD Web Wallet is built on the secure and reliable Fuse network. With self-custody, you have exclusive control over your private keys, ensuring that only you can access your digital assets.</p>
+</div>
+<div class="max-w-sm">
+<div class="flex flex-col gap-3 pb-3">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="Abstract secure blockchain network graphic." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDJnv_g5jeFJwpO0UtKxC695GvquM62kuopwhZOY0CRDS2Bz8tWHETCu1OC0X7Oe37sp8n_F2V1LSE9uqn6g6Du_qZk8qONxQukm94AiLfGE0TDvmOY3kkBDgs5-Rqw2lC4hExr0Mpd97719v-ZhCsxCGV-SOSmFvJJioeYoJw0ZnXdewF_xwctJNflsx7LrhRZEAwl5OAwGkfuDW2DwWp5Z4e-Yr9FxrWdxsgOGHoSNHpR_mJ7tFSHktZwjWIRezeCUlzqS61avy-P");'></div>
+<div>
+<p class="text-slate-800 dark:text-white text-lg font-medium leading-normal">Complete Control</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Your funds are secured on-chain and are only accessible by you.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-200 dark:bg-black/30">
+<div class="container mx-auto px-4 py-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl">account_balance_wallet</span>
+<span class="text-base font-bold text-slate-800 dark:text-white">DZD Wallet</span>
+</div>
+<div class="flex gap-6 text-slate-600 dark:text-slate-400">
+<a class="hover:text-primary" href="#">Terms of Service</a>
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Support</a>
+</div>
+<div class="flex gap-4 text-slate-600 dark:text-slate-400">
+<a class="hover:text-primary" data-alt="Twitter social media link" href="#">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M22 4s-.7 2.1-2 3.4c1.6 1.4 3.3 4.9 3.3 4.9-6.1 1.2-12.1 2.4-12.1 2.4L4 20s-1.5-5.6 4.3-9.3c-1.4 1-2.2 2.3-2.2 2.3-2.2-2.8-2.2-6.8 0-9.2 0 0 2.6.7 4.4 2.3 1.9-2.2 6.1-2.2 6.1-2.2z"></path></svg>
+</a>
+<a class="hover:text-primary" data-alt="Discord social media link" href="#">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a10 10 0 0 0-10 10c0 5.52 4.48 10 10 10s10-4.48 10-10A10 10 0 0 0 12 2z"></path><path d="m15.5 8.5-3 3-1.5-1.5"></path></svg>
+</a>
+<a class="hover:text-primary" data-alt="Telegram social media link" href="#">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M22 2 11 13"></path><path d="M22 2 15 22 11 13 2 9z"></path></svg>
+</a>
+</div>
+</div>
+<div class="text-center text-slate-500 dark:text-slate-500 text-sm mt-6 border-t border-slate-300 dark:border-slate-700 pt-6">
+                    © 2024 DZD Wallet. All Rights Reserved.
+                </div>
+</div>
+</footer>
+</div>
+
+  </div>
+  <footer>
+    <p>Déployé via GitHub Pages — voir README pour instructions.</p>
+  </footer>
+</main>
+</body>
+</html>
